@@ -1,0 +1,13 @@
+# Sensitive operational material belongs in an approved vault, not Git.
+*.backup
+*.rsc
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env
+secrets/
+evidence/
